@@ -1,0 +1,161 @@
+{
+  "scenario": "exp6 CSI geometries (seed 20261127); first 10 identical to run_all exp6; LUT n_A=16",
+  "angle_errs_deg": [
+    2.5,
+    3.0,
+    4.0,
+    6.0
+  ],
+  "first10_geoms": [
+    {
+      "angle_err_deg": 2.5,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 21.71,
+      "vol_med_db": 20.41,
+      "theta0_med_db": 20.21,
+      "hb_minus_amp_paired_median": {
+        "point": 0.9498860827726325,
+        "ci95_lo": -1.4015506388999164,
+        "ci95_hi": 8.166389527620268
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 0.0025241723809941163,
+        "ci95_lo": -3.2845447103980625,
+        "ci95_hi": 6.761011807146157
+      },
+      "frac_geoms_hb_better_than_amp": 0.6
+    },
+    {
+      "angle_err_deg": 3.0,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 21.52,
+      "vol_med_db": 19.95,
+      "theta0_med_db": 21.84,
+      "hb_minus_amp_paired_median": {
+        "point": -0.04469257376300817,
+        "ci95_lo": -1.7572541004417808,
+        "ci95_hi": 7.27001420345678
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 0.209734792391556,
+        "ci95_lo": -1.9748671733413818,
+        "ci95_hi": 10.266239349711398
+      },
+      "frac_geoms_hb_better_than_amp": 0.5
+    },
+    {
+      "angle_err_deg": 4.0,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 17.64,
+      "vol_med_db": 17.38,
+      "theta0_med_db": 16.85,
+      "hb_minus_amp_paired_median": {
+        "point": -0.8839443486933831,
+        "ci95_lo": -2.5495124941295693,
+        "ci95_hi": 4.200674237983426
+      },
+      "vol_minus_amp_paired_median": {
+        "point": -1.8040335035385764,
+        "ci95_lo": -4.101951210404106,
+        "ci95_hi": 4.1160369320039045
+      },
+      "frac_geoms_hb_better_than_amp": 0.4
+    },
+    {
+      "angle_err_deg": 6.0,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 20.99,
+      "vol_med_db": 18.4,
+      "theta0_med_db": 21.5,
+      "hb_minus_amp_paired_median": {
+        "point": 0.4666958095991145,
+        "ci95_lo": -1.97241946290025,
+        "ci95_hi": 2.9239612865166906
+      },
+      "vol_minus_amp_paired_median": {
+        "point": -1.5110370767349086,
+        "ci95_lo": -3.5767714343119863,
+        "ci95_hi": 2.8972365394941395
+      },
+      "frac_geoms_hb_better_than_amp": 0.6
+    }
+  ],
+  "all_geoms": [
+    {
+      "angle_err_deg": 2.5,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 20.34,
+      "vol_med_db": 19.03,
+      "theta0_med_db": 18.27,
+      "hb_minus_amp_paired_median": {
+        "point": 2.241348559390273,
+        "ci95_lo": 0.4929931898964277,
+        "ci95_hi": 4.584196588828302
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 2.144440816604637,
+        "ci95_lo": -0.049860567558008384,
+        "ci95_hi": 3.924272673962417
+      },
+      "frac_geoms_hb_better_than_amp": 0.733
+    },
+    {
+      "angle_err_deg": 3.0,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 18.7,
+      "vol_med_db": 18.33,
+      "theta0_med_db": 17.6,
+      "hb_minus_amp_paired_median": {
+        "point": 1.6736061596211318,
+        "ci95_lo": -0.04469257376300817,
+        "ci95_hi": 4.18977334575121
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 0.9414211576593221,
+        "ci95_lo": -0.45872174338923166,
+        "ci95_hi": 3.6785852150382645
+      },
+      "frac_geoms_hb_better_than_amp": 0.667
+    },
+    {
+      "angle_err_deg": 4.0,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 16.18,
+      "vol_med_db": 16.66,
+      "theta0_med_db": 15.44,
+      "hb_minus_amp_paired_median": {
+        "point": -0.7022720287563793,
+        "ci95_lo": -2.044170549434409,
+        "ci95_hi": 1.8053234577275248
+      },
+      "vol_minus_amp_paired_median": {
+        "point": -0.006617004899407863,
+        "ci95_lo": -2.1803146246164116,
+        "ci95_hi": 2.8773182274086473
+      },
+      "frac_geoms_hb_better_than_amp": 0.467
+    },
+    {
+      "angle_err_deg": 6.0,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 18.8,
+      "vol_med_db": 16.4,
+      "theta0_med_db": 16.36,
+      "hb_minus_amp_paired_median": {
+        "point": -0.16610820146067296,
+        "ci95_lo": -1.2086679822092279,
+        "ci95_hi": 1.1782913949896328
+      },
+      "vol_minus_amp_paired_median": {
+        "point": -0.4517983231880889,
+        "ci95_lo": -2.0026562575451017,
+        "ci95_hi": 1.3023982345413625
+      },
+      "frac_geoms_hb_better_than_amp": 0.467
+    }
+  ],
+  "n_geometries": 30,
+  "paired_crossover_deg_first10_hb": 2.978,
+  "paired_crossover_deg_all_hb": 3.704,
+  "paired_crossover_deg_all_vol": 3.993
+}

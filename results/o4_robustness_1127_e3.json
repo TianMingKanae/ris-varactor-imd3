@@ -1,0 +1,272 @@
+{
+  "scenario": "exp6 CSI geometries (seed 20261127); first 10 identical to run_all exp6; LUT n_A=16",
+  "angle_errs_deg": [
+    0.0,
+    0.5,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "first10_geoms": [
+    {
+      "angle_err_deg": 0.0,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 26.8,
+      "vol_med_db": 25.36,
+      "theta0_med_db": 24.18,
+      "hb_minus_amp_paired_median": {
+        "point": 4.971681004195382,
+        "ci95_lo": 2.033601070662314,
+        "ci95_hi": 17.13625542785633
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 4.683664757598775,
+        "ci95_lo": 1.2606839239351348,
+        "ci95_hi": 13.476574117342606
+      },
+      "frac_geoms_hb_better_than_amp": 0.9
+    },
+    {
+      "angle_err_deg": 0.5,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 25.87,
+      "vol_med_db": 25.37,
+      "theta0_med_db": 23.59,
+      "hb_minus_amp_paired_median": {
+        "point": 4.879272730810449,
+        "ci95_lo": 2.0581869740407015,
+        "ci95_hi": 14.047186516755504
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 4.323287958686716,
+        "ci95_lo": 1.6881621860871547,
+        "ci95_hi": 15.07530748979355
+      },
+      "frac_geoms_hb_better_than_amp": 0.9
+    },
+    {
+      "angle_err_deg": 1.0,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 24.53,
+      "vol_med_db": 24.66,
+      "theta0_med_db": 23.67,
+      "hb_minus_amp_paired_median": {
+        "point": 3.9255509858915723,
+        "ci95_lo": 0.8193516902584221,
+        "ci95_hi": 10.671883745690547
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 4.346442270856631,
+        "ci95_lo": 1.2075406981375671,
+        "ci95_hi": 14.918200164545631
+      },
+      "frac_geoms_hb_better_than_amp": 0.9
+    },
+    {
+      "angle_err_deg": 1.25,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 23.68,
+      "vol_med_db": 24.43,
+      "theta0_med_db": 22.95,
+      "hb_minus_amp_paired_median": {
+        "point": 3.4978801231445136,
+        "ci95_lo": 0.36482966283857365,
+        "ci95_hi": 9.72043079114274
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 4.401508414273714,
+        "ci95_lo": 0.8783558462463361,
+        "ci95_hi": 12.208834206881463
+      },
+      "frac_geoms_hb_better_than_amp": 0.8
+    },
+    {
+      "angle_err_deg": 1.5,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 21.69,
+      "vol_med_db": 22.86,
+      "theta0_med_db": 21.22,
+      "hb_minus_amp_paired_median": {
+        "point": 2.3985092571734103,
+        "ci95_lo": -1.3474533304732077,
+        "ci95_hi": 8.832391123331949
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 3.662534995443231,
+        "ci95_lo": -0.038161573294804185,
+        "ci95_hi": 11.451640684259733
+      },
+      "frac_geoms_hb_better_than_amp": 0.7
+    },
+    {
+      "angle_err_deg": 1.75,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 20.0,
+      "vol_med_db": 21.61,
+      "theta0_med_db": 19.69,
+      "hb_minus_amp_paired_median": {
+        "point": 0.45443693373198535,
+        "ci95_lo": -1.7461634854106076,
+        "ci95_hi": 7.837816408213991
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 2.6690803534390373,
+        "ci95_lo": -0.6994678590673846,
+        "ci95_hi": 11.128789261638566
+      },
+      "frac_geoms_hb_better_than_amp": 0.5
+    },
+    {
+      "angle_err_deg": 2.0,
+      "amp_safe_med_db": 21.76,
+      "hb_med_db": 18.65,
+      "vol_med_db": 19.81,
+      "theta0_med_db": 18.75,
+      "hb_minus_amp_paired_median": {
+        "point": 1.7186393096885055,
+        "ci95_lo": -1.473292727948234,
+        "ci95_hi": 7.272459816114987
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 1.7006558883551843,
+        "ci95_lo": -2.5101342644383386,
+        "ci95_hi": 9.953375221121519
+      },
+      "frac_geoms_hb_better_than_amp": 0.6
+    }
+  ],
+  "all_geoms": [
+    {
+      "angle_err_deg": 0.0,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 26.9,
+      "vol_med_db": 25.13,
+      "theta0_med_db": 22.19,
+      "hb_minus_amp_paired_median": {
+        "point": 8.014400421600065,
+        "ci95_lo": 5.4376660967822925,
+        "ci95_hi": 12.458318126011108
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 6.27863918858171,
+        "ci95_lo": 4.446736874722484,
+        "ci95_hi": 9.430894487449326
+      },
+      "frac_geoms_hb_better_than_amp": 0.967
+    },
+    {
+      "angle_err_deg": 0.5,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 25.55,
+      "vol_med_db": 24.89,
+      "theta0_med_db": 22.59,
+      "hb_minus_amp_paired_median": {
+        "point": 6.939433262798011,
+        "ci95_lo": 4.977711608219332,
+        "ci95_hi": 10.172922561790578
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 6.84622850876187,
+        "ci95_lo": 4.222404596323928,
+        "ci95_hi": 9.179830684862056
+      },
+      "frac_geoms_hb_better_than_amp": 0.967
+    },
+    {
+      "angle_err_deg": 1.0,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 24.12,
+      "vol_med_db": 23.8,
+      "theta0_med_db": 21.4,
+      "hb_minus_amp_paired_median": {
+        "point": 5.537430376432075,
+        "ci95_lo": 3.9255509858915723,
+        "ci95_hi": 8.453218759347607
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 5.281874031519038,
+        "ci95_lo": 3.9542893706367224,
+        "ci95_hi": 7.096645219154219
+      },
+      "frac_geoms_hb_better_than_amp": 0.967
+    },
+    {
+      "angle_err_deg": 1.25,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 23.12,
+      "vol_med_db": 23.8,
+      "theta0_med_db": 21.21,
+      "hb_minus_amp_paired_median": {
+        "point": 4.717136155001942,
+        "ci95_lo": 3.1743907032198164,
+        "ci95_hi": 7.839741688239335
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 5.024417962239733,
+        "ci95_lo": 3.730682385786693,
+        "ci95_hi": 6.500788882327775
+      },
+      "frac_geoms_hb_better_than_amp": 0.9
+    },
+    {
+      "angle_err_deg": 1.5,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 21.72,
+      "vol_med_db": 22.37,
+      "theta0_med_db": 20.0,
+      "hb_minus_amp_paired_median": {
+        "point": 4.370179587429404,
+        "ci95_lo": 1.2218798485035496,
+        "ci95_hi": 7.1397428374695835
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 4.205295523626294,
+        "ci95_lo": 3.356976582872883,
+        "ci95_hi": 5.005987498410278
+      },
+      "frac_geoms_hb_better_than_amp": 0.8
+    },
+    {
+      "angle_err_deg": 1.75,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 21.05,
+      "vol_med_db": 22.62,
+      "theta0_med_db": 19.17,
+      "hb_minus_amp_paired_median": {
+        "point": 3.0334914729480325,
+        "ci95_lo": 0.30309030762946065,
+        "ci95_hi": 6.4933952418458265
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 3.7398671629866356,
+        "ci95_lo": 2.0084653166000273,
+        "ci95_hi": 5.265835429636023
+      },
+      "frac_geoms_hb_better_than_amp": 0.667
+    },
+    {
+      "angle_err_deg": 2.0,
+      "amp_safe_med_db": 18.02,
+      "hb_med_db": 20.35,
+      "vol_med_db": 21.58,
+      "theta0_med_db": 19.27,
+      "hb_minus_amp_paired_median": {
+        "point": 2.663506902823366,
+        "ci95_lo": 0.513244252055097,
+        "ci95_hi": 5.803155013118085
+      },
+      "vol_minus_amp_paired_median": {
+        "point": 3.528627443758124,
+        "ci95_lo": 1.248977951828528,
+        "ci95_hi": 4.63579075133873
+      },
+      "frac_geoms_hb_better_than_amp": 0.7
+    }
+  ],
+  "n_geometries": 30,
+  "paired_crossover_deg_first10_hb": null,
+  "paired_crossover_deg_all_hb": null,
+  "paired_crossover_deg_all_vol": null
+}

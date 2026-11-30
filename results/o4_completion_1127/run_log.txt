@@ -1,0 +1,93 @@
+[e9] 0 geometries done, 30 to run
+  e9 g000 ok (221.4s)  t=222s
+  e9 g001 ok (241.2s)  t=242s
+  e9 g002 ok (242.2s)  t=243s
+  e9 g003 ok (237.6s)  t=243s
+  e9 g004 ok (237.3s)  t=243s
+  e9 g005 ok (222.9s)  t=243s
+  e9 g006 ok (240.1s)  t=243s
+  e9 g007 ok (232.4s)  t=243s
+  e9 g008 ok (243.3s)  t=244s
+  e9 g009 ok (246.9s)  t=248s
+  e9 g010 ok (227.0s)  t=248s
+  e9 g011 ok (245.3s)  t=248s
+  e9 g012 ok (244.2s)  t=248s
+  e9 g013 ok (240.5s)  t=463s
+  e9 g014 ok (231.2s)  t=463s
+  e9 g015 ok (224.5s)  t=463s
+  e9 g016 ok (240.6s)  t=474s
+  e9 g017 ok (228.6s)  t=474s
+  e9 g018 ok (229.0s)  t=474s
+  e9 g019 ok (230.2s)  t=474s
+  e9 g020 ok (226.5s)  t=474s
+  e9 g021 ok (272.8s)  t=516s
+  e9 g022 ok (266.6s)  t=516s
+  e9 g023 ok (231.3s)  t=516s
+  e9 g024 ok (262.0s)  t=516s
+  e9 g025 ok (265.5s)  t=516s
+  e9 g026 ok (196.3s)  t=649s
+  e9 g027 ok (197.7s)  t=653s
+  e9 g028 ok (189.8s)  t=653s
+  e9 g029 ok (187.1s)  t=654s
+  e9 0.02|nominal_mask: med {'amp_safe': -73.63, 'volterra_null': -86.69, 'hb_lut_null': -86.72} | hb_lut_null-amp_safe +12.37 [+10.74,+14.74] hb_lut_null-volterra_null +0.01 [-0.47,+0.42] volterra_null-amp_safe +11.92 [+10.58,+15.49]
+      sampled<0 [139, 148, 140] cert<0 [235, 234, 234] /240
+  e9 0.02|robust_2: med {'amp_safe': -78.26, 'volterra_null': -92.73, 'hb_lut_null': -92.98} | hb_lut_null-amp_safe +13.38 [+11.36,+16.87] hb_lut_null-volterra_null -0.04 [-0.31,+0.34] volterra_null-amp_safe +12.75 [+11.25,+16.67]
+      sampled<0 [0, 0, 0] cert<0 [1, 0, 0] /240
+  e9 0.05|nominal_mask: med {'amp_safe': -71.37, 'volterra_null': -76.94, 'hb_lut_null': -77.0} | hb_lut_null-amp_safe +6.23 [+5.10,+7.00] hb_lut_null-volterra_null +0.37 [-0.13,+0.73] volterra_null-amp_safe +6.30 [+4.35,+7.61]
+      sampled<0 [240, 240, 240] cert<0 [240, 240, 240] /240
+  e9 0.05|robust_5: med {'amp_safe': -82.77, 'volterra_null': -90.65, 'hb_lut_null': -90.33} | hb_lut_null-amp_safe +8.41 [+7.36,+10.51] hb_lut_null-volterra_null -0.09 [-0.20,+0.19] volterra_null-amp_safe +8.36 [+6.79,+10.49]
+      sampled<0 [0, 0, 0] cert<0 [3, 1, 1] /240
+  saved results/o4_completion_1127/e9_summary.json
+[e9] done in 660.1s
+[e10] 0 geometries done, 30 to run
+  e10 g000 ok (268.6s)  t=269s
+  e10 g001 ok (263.9s)  t=269s
+  e10 g002 ok (270.1s)  t=271s
+  e10 g003 ok (264.7s)  t=271s
+  e10 g004 ok (272.1s)  t=273s
+  e10 g005 ok (260.9s)  t=273s
+  e10 g006 ok (264.0s)  t=273s
+  e10 g007 ok (281.4s)  t=282s
+  e10 g008 ok (263.8s)  t=282s
+  e10 g009 ok (269.7s)  t=282s
+  e10 g010 ok (271.4s)  t=282s
+  e10 g011 ok (265.0s)  t=282s
+  e10 g012 ok (262.6s)  t=282s
+  e10 g013 ok (276.6s)  t=538s
+  e10 g014 ok (277.9s)  t=541s
+  e10 g015 ok (281.5s)  t=546s
+  e10 g016 ok (273.2s)  t=546s
+  e10 g017 ok (281.4s)  t=546s
+  e10 g018 ok (285.8s)  t=551s
+  e10 g019 ok (276.0s)  t=551s
+  e10 g020 ok (282.0s)  t=551s
+  e10 g021 ok (276.2s)  t=551s
+  e10 g022 ok (276.5s)  t=551s
+  e10 g023 ok (276.5s)  t=551s
+  e10 g024 ok (275.9s)  t=551s
+  e10 g025 ok (273.1s)  t=555s
+  e10 g026 ok (236.3s)  t=774s
+  e10 g027 ok (234.8s)  t=774s
+  e10 g028 ok (238.2s)  t=780s
+  e10 g029 ok (233.4s)  t=780s
+  e10 0.02|nominal_mask: med {'amp_safe': 30.38, 'amp_safe_equal_rx': 34.2, 'volterra_safe': 32.97, 'hb_lut': 35.27} | hb_lut-amp_safe_equal_rx +1.27 [+1.02,+1.67] hb_lut-volterra_safe +2.25 [+2.15,+2.30] volterra_safe-amp_safe_equal_rx -1.13 [-1.23,-0.84]
+      sampled<0 [156, 12, 37, 24] cert<0 [238, 35, 121, 111] /240
+  e10 0.02|robust_2: med {'amp_safe': 33.85, 'amp_safe_equal_rx': 34.74, 'volterra_safe': 34.18, 'hb_lut': 35.18} | hb_lut-amp_safe_equal_rx +0.45 [+0.28,+0.53] hb_lut-volterra_safe +0.78 [+0.56,+1.28] volterra_safe-amp_safe_equal_rx -0.34 [-0.92,+0.04]
+      sampled<0 [0, 0, 0, 0] cert<0 [1, 0, 1, 1] /240
+  e10 0.05|nominal_mask: med {'amp_safe': 29.35, 'amp_safe_equal_rx': 33.22, 'volterra_safe': 31.98, 'hb_lut': 34.55} | hb_lut-amp_safe_equal_rx +1.44 [+1.08,+1.78] hb_lut-volterra_safe +2.38 [+2.24,+2.68] volterra_safe-amp_safe_equal_rx -1.22 [-1.41,-0.96]
+      sampled<0 [240, 117, 228, 167] cert<0 [240, 191, 236, 220] /240
+  e10 0.05|robust_5: med {'amp_safe': 37.18, 'amp_safe_equal_rx': 37.2, 'volterra_safe': 37.31, 'hb_lut': 37.34} | hb_lut-amp_safe_equal_rx +0.12 [+0.06,+0.16] hb_lut-volterra_safe +0.06 [+0.02,+0.08] volterra_safe-amp_safe_equal_rx +0.05 [+0.01,+0.12]
+      sampled<0 [0, 0, 0, 0] cert<0 [2, 2, 2, 2] /240
+  saved results/o4_completion_1127/e10_summary.json
+[e10] done in 787.0s
+[e11] negative CSI shifts (0.0, -0.5, -1.0, -1.5, -2.0, -2.5, -3.0, -4.0, -6.0) x 30 exp6 geometries ...
+  err=+0.00: Amp=18.02 HB=26.9 Vol=25.13 | HB-Amp +8.01 [+5.44,+12.46] Vol-Amp +6.28
+  err=-0.50: Amp=18.02 HB=25.45 Vol=24.15 | HB-Amp +7.00 [+4.77,+11.25] Vol-Amp +5.56
+  err=-1.00: Amp=18.02 HB=24.18 Vol=22.43 | HB-Amp +5.37 [+3.52,+8.34] Vol-Amp +4.62
+  err=-1.50: Amp=18.02 HB=23.57 Vol=20.34 | HB-Amp +4.75 [+2.81,+7.19] Vol-Amp +2.78
+  err=-2.00: Amp=18.02 HB=21.6 Vol=20.54 | HB-Amp +3.74 [+0.80,+5.18] Vol-Amp +2.10
+  err=-2.50: Amp=18.02 HB=19.83 Vol=19.48 | HB-Amp +2.77 [+0.16,+4.09] Vol-Amp +1.74
+  err=-3.00: Amp=18.02 HB=19.34 Vol=18.66 | HB-Amp +2.70 [-0.07,+4.08] Vol-Amp +1.49
+  err=-4.00: Amp=18.02 HB=16.66 Vol=18.31 | HB-Amp +0.58 [-1.33,+2.24] Vol-Amp +0.54
+  err=-6.00: Amp=18.02 HB=16.23 Vol=16.56 | HB-Amp -1.25 [-2.60,+1.66] Vol-Amp -1.09
+[e11] done in 252.3s

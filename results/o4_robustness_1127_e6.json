@@ -1,0 +1,244 @@
+{
+  "scenario": "exp4 victim nulling, SMV1231-2.4G",
+  "n_draws": 100,
+  "sigma_r": 0.05,
+  "robust_mask": "V_min table = min over Cj0 x {1, 1+-1.5s, 1+-3s}, R x {1+-3 s_R}",
+  "cases": {
+    "sigmaC_2pct__nominal_mask": {
+      "nominal_cell": {
+        "amp_safe": {
+          "imd_dbm": -73.16,
+          "ue_dbm": -26.62,
+          "min_vc_sampled": 0.1554
+        },
+        "volterra_null": {
+          "imd_dbm": -92.2,
+          "ue_dbm": -27.03,
+          "min_vc_sampled": 0.1554
+        },
+        "hb_lut_null": {
+          "imd_dbm": -124.43,
+          "ue_dbm": -27.06,
+          "min_vc_sampled": 0.1554
+        }
+      },
+      "imd_median_dbm": {
+        "amp_safe": -72.33,
+        "volterra_null": -82.95,
+        "hb_lut_null": -83.06
+      },
+      "imd_p90_dbm": {
+        "amp_safe": -70.13,
+        "volterra_null": -77.77,
+        "hb_lut_null": -78.32
+      },
+      "ue_median_dbm": {
+        "amp_safe": -26.6,
+        "volterra_null": -27.01,
+        "hb_lut_null": -27.05
+      },
+      "frac_draws_negative_sampled": {
+        "amp_safe": 0.92,
+        "volterra_null": 0.92,
+        "hb_lut_null": 0.93
+      },
+      "min_vc_sampled_worst_v": {
+        "amp_safe": -0.2447,
+        "volterra_null": -0.2447,
+        "hb_lut_null": -0.2447
+      },
+      "hb_vs_amp_paired_suppression": {
+        "point": 10.975468124345028,
+        "ci95_lo": 9.578190826509491,
+        "ci95_hi": 12.41509997574245
+      },
+      "hb_vs_volterra_paired_suppression": {
+        "point": 0.9022218027389215,
+        "ci95_lo": 0.5148675124936659,
+        "ci95_hi": 1.1357235387911828
+      },
+      "volterra_vs_amp_paired_suppression": {
+        "point": 9.813005810554074,
+        "ci95_lo": 8.682891144053087,
+        "ci95_hi": 12.242581131334795
+      }
+    },
+    "sigmaC_2pct__robust_2": {
+      "nominal_cell": {
+        "amp_safe": {
+          "imd_dbm": -79.75,
+          "ue_dbm": -27.68,
+          "min_vc_sampled": 0.4638
+        },
+        "volterra_null": {
+          "imd_dbm": -102.07,
+          "ue_dbm": -27.98,
+          "min_vc_sampled": 0.4638
+        },
+        "hb_lut_null": {
+          "imd_dbm": -145.1,
+          "ue_dbm": -28.06,
+          "min_vc_sampled": 0.4638
+        }
+      },
+      "imd_median_dbm": {
+        "amp_safe": -78.88,
+        "volterra_null": -89.61,
+        "hb_lut_null": -90.07
+      },
+      "imd_p90_dbm": {
+        "amp_safe": -76.63,
+        "volterra_null": -84.74,
+        "hb_lut_null": -84.9
+      },
+      "ue_median_dbm": {
+        "amp_safe": -27.66,
+        "volterra_null": -27.96,
+        "hb_lut_null": -28.04
+      },
+      "frac_draws_negative_sampled": {
+        "amp_safe": 0.0,
+        "volterra_null": 0.0,
+        "hb_lut_null": 0.0
+      },
+      "min_vc_sampled_worst_v": {
+        "amp_safe": 0.1477,
+        "volterra_null": 0.1477,
+        "hb_lut_null": 0.1477
+      },
+      "hb_vs_amp_paired_suppression": {
+        "point": 10.842754362667407,
+        "ci95_lo": 9.553379144098358,
+        "ci95_hi": 11.956921279285474
+      },
+      "hb_vs_volterra_paired_suppression": {
+        "point": 0.5760760072689308,
+        "ci95_lo": 0.22465669773461627,
+        "ci95_hi": 1.0408662289318258
+      },
+      "volterra_vs_amp_paired_suppression": {
+        "point": 10.477818191443397,
+        "ci95_lo": 9.37655600326648,
+        "ci95_hi": 12.225599849897492
+      }
+    },
+    "sigmaC_5pct__nominal_mask": {
+      "nominal_cell": {
+        "amp_safe": {
+          "imd_dbm": -73.16,
+          "ue_dbm": -26.62,
+          "min_vc_sampled": 0.1554
+        },
+        "volterra_null": {
+          "imd_dbm": -92.2,
+          "ue_dbm": -27.03,
+          "min_vc_sampled": 0.1554
+        },
+        "hb_lut_null": {
+          "imd_dbm": -124.43,
+          "ue_dbm": -27.06,
+          "min_vc_sampled": 0.1554
+        }
+      },
+      "imd_median_dbm": {
+        "amp_safe": -69.31,
+        "volterra_null": -74.25,
+        "hb_lut_null": -74.13
+      },
+      "imd_p90_dbm": {
+        "amp_safe": -64.6,
+        "volterra_null": -67.06,
+        "hb_lut_null": -67.13
+      },
+      "ue_median_dbm": {
+        "amp_safe": -26.51,
+        "volterra_null": -26.98,
+        "hb_lut_null": -27.02
+      },
+      "frac_draws_negative_sampled": {
+        "amp_safe": 1.0,
+        "volterra_null": 1.0,
+        "hb_lut_null": 1.0
+      },
+      "min_vc_sampled_worst_v": {
+        "amp_safe": -0.6123,
+        "volterra_null": -0.6123,
+        "hb_lut_null": -0.6123
+      },
+      "hb_vs_amp_paired_suppression": {
+        "point": 4.272609095459096,
+        "ci95_lo": 3.110372365154344,
+        "ci95_hi": 5.854577306976523
+      },
+      "hb_vs_volterra_paired_suppression": {
+        "point": 0.2245738892162663,
+        "ci95_lo": -0.3227105975805884,
+        "ci95_hi": 0.5755750124657055
+      },
+      "volterra_vs_amp_paired_suppression": {
+        "point": 4.221038618278008,
+        "ci95_lo": 2.589154902383882,
+        "ci95_hi": 5.420943867831312
+      }
+    },
+    "sigmaC_5pct__robust_5": {
+      "nominal_cell": {
+        "amp_safe": {
+          "imd_dbm": -85.26,
+          "ue_dbm": -29.05,
+          "min_vc_sampled": 0.8165
+        },
+        "volterra_null": {
+          "imd_dbm": -118.83,
+          "ue_dbm": -29.18,
+          "min_vc_sampled": 0.8165
+        },
+        "hb_lut_null": {
+          "imd_dbm": -160.13,
+          "ue_dbm": -29.82,
+          "min_vc_sampled": 0.8165
+        }
+      },
+      "imd_median_dbm": {
+        "amp_safe": -83.34,
+        "volterra_null": -90.44,
+        "hb_lut_null": -90.42
+      },
+      "imd_p90_dbm": {
+        "amp_safe": -80.05,
+        "volterra_null": -83.76,
+        "hb_lut_null": -85.13
+      },
+      "ue_median_dbm": {
+        "amp_safe": -28.98,
+        "volterra_null": -29.11,
+        "hb_lut_null": -29.72
+      },
+      "frac_draws_negative_sampled": {
+        "amp_safe": 0.0,
+        "volterra_null": 0.0,
+        "hb_lut_null": 0.0
+      },
+      "min_vc_sampled_worst_v": {
+        "amp_safe": 0.1994,
+        "volterra_null": 0.1994,
+        "hb_lut_null": 0.1994
+      },
+      "hb_vs_amp_paired_suppression": {
+        "point": 6.795926126952622,
+        "ci95_lo": 5.339851464441381,
+        "ci95_hi": 8.611356769565248
+      },
+      "hb_vs_volterra_paired_suppression": {
+        "point": -0.20648577879375551,
+        "ci95_lo": -1.4857920984338762,
+        "ci95_hi": 0.703485454529833
+      },
+      "volterra_vs_amp_paired_suppression": {
+        "point": 6.6593967327249075,
+        "ci95_lo": 5.1506479451171,
+        "ci95_hi": 8.369645365244097
+      }
+    }
+  }
+}

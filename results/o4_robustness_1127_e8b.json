@@ -1,0 +1,58 @@
+{
+  "scenario": "Regime I hero, robust mask, Amp-Safe at backed-off EIRP so nominal-cell P_sig equals HB-LUT",
+  "n_draws": 100,
+  "cases": {
+    "sigmaC_2pct__robust_2": {
+      "eirp_equal_rx_dbm": 42.619,
+      "nominal_cell": {
+        "hb_sdr": 35.57,
+        "hb_psig": -29.19,
+        "amp_eq_sdr": 35.06,
+        "amp_eq_psig": -29.19
+      },
+      "sdr_median_db": {
+        "hb_lut": 35.35,
+        "amp_safe_equal_rx": 34.85
+      },
+      "p_sig_median_dbm": {
+        "hb_lut": -29.17,
+        "amp_safe_equal_rx": -29.17
+      },
+      "frac_draws_negative_sampled": {
+        "hb_lut": 0.0,
+        "amp_safe_equal_rx": 0.0
+      },
+      "hb_minus_amp_equal_rx_sdr": {
+        "point": 0.5359518344400911,
+        "ci95_lo": 0.5238474695109403,
+        "ci95_hi": 0.5462600535198376
+      }
+    },
+    "sigmaC_5pct__robust_5": {
+      "eirp_equal_rx_dbm": 42.995,
+      "nominal_cell": {
+        "hb_sdr": 38.82,
+        "hb_psig": -30.3,
+        "amp_eq_sdr": 38.74,
+        "amp_eq_psig": -30.3
+      },
+      "sdr_median_db": {
+        "hb_lut": 37.91,
+        "amp_safe_equal_rx": 37.82
+      },
+      "p_sig_median_dbm": {
+        "hb_lut": -30.21,
+        "amp_safe_equal_rx": -30.21
+      },
+      "frac_draws_negative_sampled": {
+        "hb_lut": 0.0,
+        "amp_safe_equal_rx": 0.0
+      },
+      "hb_minus_amp_equal_rx_sdr": {
+        "point": 0.08256198122036196,
+        "ci95_lo": 0.07193101023131021,
+        "ci95_hi": 0.09226625911471231
+      }
+    }
+  }
+}

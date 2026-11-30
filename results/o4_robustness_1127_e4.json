@@ -1,0 +1,18 @@
+{
+  "n_geometries": 20,
+  "note": "single process, 1 BLAS thread, wall clock ms, LUT built once (excluded)",
+  "median_ms": {
+    "amp_safe": 839.84,
+    "common_phase_opt": 911.95,
+    "linear_acs_safe": 991.48,
+    "volterra_safe": 969.31,
+    "hb_lut_sindr": 1831.56
+  },
+  "p90_ms": {
+    "amp_safe": 912.42,
+    "common_phase_opt": 962.25,
+    "linear_acs_safe": 1065.59,
+    "volterra_safe": 1014.29,
+    "hb_lut_sindr": 1942.85
+  }
+}
